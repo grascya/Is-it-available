@@ -9,7 +9,7 @@ Built after wasting time researching Polar, only to find it wasn't available in 
 Works with Claude Code, Cursor, Windsurf, and other agents that support the Agent Skills format.
 
 ```
-npx skills add <owner>/is-it-available
+npx skills add grascya/is-it-available
 ```
 
 Or copy the `is-it-available/` folder manually into your agent's skills directory:
